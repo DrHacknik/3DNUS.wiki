@@ -15,7 +15,8 @@ In order to do this, you'll need a Computer, and a Copy of Visual Studio. You ca
 Program Suite to compile ".exe" app's. 
 Currently, it's Slot based, but soon it (hopefully) wont. 
 You can compile your Finished extension in the DevKit, and write some quick scripts. 
-Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. 
+Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. I plan on making it Read information from 
+an .xml file rater than Multiple .ini files. 
 
 #####Virtual NAND Mode
 Currently, Virtual NAND Mode is still under the 'Thought" phase, and we're still planning it out. 
