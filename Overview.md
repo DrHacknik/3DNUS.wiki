@@ -1,5 +1,5 @@
 #Overview of 3DNUS 
-This Overview Supports 2.4-2.5
+This Overview Supports 2.5-2.6 
 
 #####The Basics 
 3DNUS allows you to download Nintendo 3DS Firmwares, and Titles. 
