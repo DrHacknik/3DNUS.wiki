@@ -1,6 +1,7 @@
 # **Current & Previous Builds**
 
 **[Ver] [Build] [STATE]**
+
 ----2016 
 * 2.6.0.1 v29412  STABLE 
 * 2.6.0.0 v29400  STABLE 
@@ -8,7 +9,9 @@
 * 2.5.4.8 v29384  PRE
 * 2.5.4.7 v29384  STABLE
 * 2.5.4.7 v29384  STABLE
+
 ----2015 
+
 * 2.5.4.6 v29376  STABLE
 * 2.5.4.6 v29376  STABLE
 * 2.5.4.6 v29373  STABLE
@@ -22,8 +25,10 @@
 * 2.4.3.0 UNKNOWN STABLE   
 * 2.4.2.0 UNKNOWN STABLE   
 * 2.4.1.0 UNKNOWN STABLE   
-* 2.4.0.0 UNKNOWN STABLE  
+* 2.4.0.0 UNKNOWN STABLE 
+ 
 ----Early 2015
+
 * 2.3.4.0 UNKNOWN BETA
 * 2.3.3.0 UNKNOWN BETA
 * 2.3.2.0 UNKNOWN BETA
