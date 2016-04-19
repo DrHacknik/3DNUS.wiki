@@ -1,5 +1,6 @@
 #Current Version 
 
+**Release Date: Around 4/11/16**
 **The Current Build is: 2.6.0.1 v29412d.** 
 **This includes x86 & x64.**
 
@@ -12,6 +13,7 @@
 
 #Next Version: 
 
+**Release Date: Around 5/1/16**
 **Version: 2.7.0.0**
 **Codename: Not Decided**
 **What to expect:**
