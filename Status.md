@@ -6,3 +6,16 @@
 **Current DevKit Build: 1.0.7; base: 2.6.0.1_v29412-core.**
 
 **Extension Manager Build: 1.1.4 v110 - Clyde Hill**
+
+
+#Next Version: 
+
+**Version: 2.7.0.0**
+**Codename: Not Decided**
+**What to expect:**
+-An Improved Updater
+-An overall Cleanup of Code, and Utilities
+-Lots of Fixes 
+-An improved Extension Manager (May include a better Extension Market--Concept) 
+
+--End of Changelog  
