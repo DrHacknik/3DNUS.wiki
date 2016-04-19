@@ -1,3 +1,5 @@
+#Current Version 
+
 **The Current Build is: 2.6.0.1 v29412d.** 
 **This includes x86 & x64.**
 
