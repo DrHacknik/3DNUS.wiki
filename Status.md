@@ -23,4 +23,4 @@
 * Lots of Fixes 
 * An improved Extension Manager (May include a better Extension Market--Concept) 
 
---End of Change-log  
+**End of Change-log**
