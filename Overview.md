@@ -1,12 +1,12 @@
 #Overview of 3DNUS 
 This Overview Supports 2.5-2.6 
 
-#####The Basics 
+##The Basics 
 3DNUS allows you to download Nintendo 3DS Firmware's, and Titles. 
 These FW's/Titles can be Packed as ".cia" files, which can also be 
 installed on a Physical Nintendo 3DS System, or on a Emulator. 
 
-#####Extensions
+##Extensions
 The Extension Manager allows you to Manage your Extensions, and Download new ones. 
 The possibilities are endless, and you can make your own Extensions. It's so simple, 
 you can do it with your eyes closed! Okay, maybe not. 
@@ -18,24 +18,24 @@ You can compile your Finished extension in the DevKit, and write some quick scri
 Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. I plan on making it Read information from 
 an .xml file rater than Multiple .ini files. 
 
-#####Virtual NAND Mode
+##Virtual NAND Mode
 **The Idea has been Completely scraped, and it will not enter Development. Sorry for any Inconvenience!**
 
-#####Cross Platform
+##Cross Platform
 I am Planning on making 3DNUS cross-platform, or Multi-platform. 
 Meaning, if your using OSX, or Linux, you'll be able to Enjoy 3DNUS Natively , rather than
 using Emulation. 
 
-#####Architecture
+##Architecture
 3DNUS Supports both x86 & x64 bit Architecture's. 
 
-#####Open-Source
+##Open-Source
 3DNUS is Fully Open-Source & Free to use! 
 We use Free/Open-Source components, and the Project is maintained by Volunteers. 
 
 NO $$, and it's Non-Profit! 
 
-#####Credits
+#Credits
 
 3DNUS was made by Dr.Hacknik (zoltx23), and @MarcuzD.
 
