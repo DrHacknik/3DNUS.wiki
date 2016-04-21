@@ -19,7 +19,7 @@ Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. I plan on making
 an .xml file rater than Multiple .ini files. 
 
 #####Virtual NAND Mode
-Currently, Virtual NAND Mode is still under the 'Thought" phase, and we're still planning it out. 
+_**The Idea has been Completely scraped, and it will not enter Development. Sorry for any Inconvenience! **_
 
 #####Cross Platform
 I am Planning on making 3DNUS cross-platform, or Multi-platform. 
@@ -53,5 +53,4 @@ And thanks to all our Patient user's, and Helpers!
 
 (C) 2014-2016 Dr.Hacknik
 Original Work by @Ground. 
-
 
