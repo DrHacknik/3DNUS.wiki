@@ -2,7 +2,7 @@
 This Overview Supports 2.5-2.6 
 
 #####The Basics 
-3DNUS allows you to download Nintendo 3DS Firmwares, and Titles. 
+3DNUS allows you to download Nintendo 3DS Firmware's, and Titles. 
 These FW's/Titles can be Packed as ".cia" files, which can also be 
 installed on a Physical Nintendo 3DS System, or on a Emulator. 
 
@@ -23,7 +23,7 @@ an .xml file rater than Multiple .ini files.
 
 #####Cross Platform
 I am Planning on making 3DNUS cross-platform, or Multi-platform. 
-Meaning, if your using OSX, or Linux, you'll be able to Enjoy 3DNUS nativily, rather than
+Meaning, if your using OSX, or Linux, you'll be able to Enjoy 3DNUS Natively , rather than
 using Emulation. 
 
 #####Architecture
@@ -43,9 +43,10 @@ Software Used:
 
 Visual Studio 2010,2013,2015. 
 Notepad++ 
+HexEditor 
 GitHub
 OneDrive
-FileTrip
+FileTrip (No Longer) 
 Gimp 2.8 
 Windows 10 x64 
 
