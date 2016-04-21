@@ -17,7 +17,7 @@
 **Release Date: Around 5/1/16**
 **Version: 2.7.0.0**
 **Codename: Not Decided**
-**What to expect:**
+### **What to expect:**
 * An Improved Updater
 * An overall Cleanup of Code, and Utilities
 * Lots of Fixes 
