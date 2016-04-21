@@ -18,9 +18,9 @@
 **Version: 2.7.0.0**
 **Codename: Not Decided**
 **What to expect:**
--An Improved Updater
--An overall Cleanup of Code, and Utilities
--Lots of Fixes 
--An improved Extension Manager (May include a better Extension Market--Concept) 
+* An Improved Updater
+* An overall Cleanup of Code, and Utilities
+* Lots of Fixes 
+* An improved Extension Manager (May include a better Extension Market--Concept) 
 
---End of Changelog  
+--End of Change-log  
