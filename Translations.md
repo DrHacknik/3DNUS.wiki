@@ -9,10 +9,10 @@ language=English
 translator=MarcusD
 
 [FirstTimeWizard]
-title=3DSNUS - First time setup Wizard
+title=3DNUS - First time setup Wizard
 
 [EulaDialog]
-title=License aggreements
+title=License aagreements
 accept=I accept the license requirements
 decline=I decline the license requirements
 next=Next
@@ -30,13 +30,13 @@ There's the `_3DNUS.i18n` namespace that provides 2 classes: `Localizer` and `Lo
 
 You can very easily translate your Form, if you're using LocalizedForm, just follow the below steps:
 
-1) Import the `_3DNUS.i18n` namespace
-2) Make sure your Form extends LocalizedForm (change `: Form` to `: LocalizedForm`
-3) Override the `ProcessTranslation` function
-4) In the overridden function yield return the controls you want to translate
-5) Set the `Tag` property of the control to a String, which will be later used to set the Control's Text
-6) Set thr `Tag` property of the Form to a String, which will be used as the INI section's namr
-7) Place the translation files in the `<source>/i18n` folder, and set the build action to `Embedded resource`
+1) Import the `_3DNUS.i18n` namespace  
+2) Make sure your Form extends LocalizedForm (change `: Form` to `: LocalizedForm`  
+3) Override the `ProcessTranslation` function  
+4) In the overridden function yield return the controls you want to translate  
+5) Set the `Tag` property of the control to a String, which will be later used to set the Control's Text  
+6) Set thr `Tag` property of the Form to a String, which will be used as the INI section's name  
+7) Place the translation files in the `<source>/i18n` folder, and set the build action to `Embedded resource`  
 
 Example:
 ```C#
