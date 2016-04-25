@@ -22,5 +22,7 @@
 * An overall Cleanup of Code, and Utilities
 * Lots of Fixes 
 * An improved Extension Manager (May include a better Extension Market--Concept) 
+* The Updater, and First Time Setup (Setup Wizard) will be Integrated into 3DNUS, rather 
+then being seperate VB.net Apps. 
 
 **End of Change-log**
