@@ -21,6 +21,7 @@
 * An Improved Updater
 * An overall Cleanup of Code, and Utilities
 * Lots of Fixes 
+* A Multi-Language Engine (Visit the Translations Page for more info); Which uses ".ini" files. 
 * An improved Extension Manager (May include a better Extension Market--Concept) 
 * The Updater, and First Time Setup (Setup Wizard) will be Integrated into 3DNUS, rather 
 then being seperate VB.net Apps. 
