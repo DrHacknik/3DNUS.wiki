@@ -9,7 +9,7 @@
 
 **Current DevKit Build: 1.0.7; base: 2.6.0.1_v29412-core.**
 
-**Extension Manager Build: 1.1.4 v110 - Clyde Hill**
+**Extension Manager Build: 1.1.4 v110 - Clyde Hill - !!Dev Build Only!!**
 
 
 #Next Version: 
