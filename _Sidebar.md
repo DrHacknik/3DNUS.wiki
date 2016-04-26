@@ -1,1 +1,1 @@
-TEST
+Welcome to the Wiki for 3DNUS. Currently, the Wiki is still being worked on! Soon though, it'll be completed! 
