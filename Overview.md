@@ -16,10 +16,10 @@ Program Suite to compile ".exe" app's.
 Currently, it's Slot based, but soon it (hopefully) wont. 
 You can compile your Finished extension in the DevKit, and write some quick scripts. 
 Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. I plan on making it Read information from 
-an .xml file rater than Multiple .ini files. 
+an .xml file rather than Multiple .ini files. 
 
 ##Virtual NAND Mode
-**The Idea has been Completely scraped, and it will not enter Development. Sorry for any Inconvenience!**
+**The Idea has been Completely scrapped, and it will not enter Development. Sorry for any Inconvenience!**
 
 ##Cross Platform
 I am Planning on making 3DNUS cross-platform, or Multi-platform. 
