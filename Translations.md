@@ -12,7 +12,7 @@ translator=MarcusD
 title=3DNUS - First time setup Wizard
 
 [EulaDialog]
-title=License aagreements
+title=License agreements
 accept=I accept the license requirements
 decline=I decline the license requirements
 next=Next
