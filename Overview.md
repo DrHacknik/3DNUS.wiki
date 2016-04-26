@@ -27,7 +27,7 @@ Meaning, if your using OSX, or Linux, you'll be able to Enjoy 3DNUS Natively , r
 using Emulation. 
 
 ##Architecture
-3DNUS Supports both x86 & x64 bit Architecture's. 
+3DNUS Supports both x86 & x64 bit Architectures. 
 
 ##Open-Source
 3DNUS is Fully Open-Source & Free to use! 
