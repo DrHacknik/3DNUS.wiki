@@ -24,7 +24,7 @@
 
 #Next Version: 
 
-**Release Date: Delayed**
+**Release Date: Delayed, **
 **Codename: Not Decided**
 ### **What to expect:**
 * An Improved Updater
