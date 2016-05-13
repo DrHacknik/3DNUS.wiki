@@ -1,4 +1,4 @@
-##Development has been suspended until further notice. Sorry for any inconvenience.  
+##Development will resume soon! 
 #Current Version: 
 
 **Release Date: Around 4/11/16.**
