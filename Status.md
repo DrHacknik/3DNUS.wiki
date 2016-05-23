@@ -3,7 +3,7 @@
 
 **Release Date: Around 4/11/16.**
 
-**The Current Build is: 2.6.0.1 v29412d.**
+**The Current Build is: 2.6.0.1 v29412e.**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
