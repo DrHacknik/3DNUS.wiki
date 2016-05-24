@@ -3,23 +3,23 @@
 
 **Release Date: Around 4/11/16.**
 
-**The Current Build is: 2.6.0.1 v29412e.**
+**The Current Build is: 2.7.0.0 v30024-pre**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
 
-**Current DevKit Build: 1.0.7; base: 2.6.0.1_v29412-core.**
+**Current DevKit Build: 1.0.7; base: 2.6.0.1 v29412-pre.**
 
 **Extension Manager Build: 1.1.4 v110 - Clyde Hill - !!Dev Build Only!!**
 
 #Current Dev Version: 
 
-**The Current Build is: 2.7.0.0 v30001_DEV.**
+**The Current Build is: 2.7.0.0 v30024-pre.**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
 
-**Current DevKit Build: 1.0.7; base: 2.6.0.1_v29412-core.**
+**Current DevKit Build: 1.0.8; base: 2.7.0.0 v30024-pre.**
 
 **Extension Manager Build: 1.1.4 v110 - Clyde Hill - !!Dev Build Only!!**
 
