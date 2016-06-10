@@ -14,7 +14,7 @@
 
 #Current Dev Version: 
 
-**The Current Build is: 2.7.0.0 v30024-pre.**
+**The Current Build is: 2.7.0.1 v30038-pre.**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
