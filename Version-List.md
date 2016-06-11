@@ -3,7 +3,8 @@
 **[Ver] [Build] [STATE]**
 
 ### Early-Present 2016 
-* 2.7.0.0 UNKNOWN UNDER DEVELOPMENT -- Not released! 
+* 2.7.0.1 v30041  STABLE
+* 2.7.0.0 v30038  PRE
 * 2.6.0.1 v29412  STABLE 
 * 2.6.0.0 v29400  STABLE 
 * 2.6.0.0 v29400  PRE 
