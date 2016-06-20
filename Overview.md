@@ -53,7 +53,9 @@ Windows 10™ x64
 And thanks to all our Patient user's, and Helpers! 
 
 © 2014-2016 Dr.Hacknik, and MarcusD
+
 ![](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/MarcusD.png)
+
 ![](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/Dr_Hacknik.png)
 
 
