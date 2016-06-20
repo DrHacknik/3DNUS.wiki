@@ -1,9 +1,9 @@
 ##Development will resume soon! 
 #Current Version: 
 
-**Release Date: Around 4/11/16.**
+**Release Date: Around 6/21/16.**
 
-**The Current Build is: 2.7.0.0 v30024-pre**
+**The Current Build is: 2.7.0.1 v30041-stable**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -14,7 +14,7 @@
 
 #Current Dev Version: 
 
-**The Current Build is: 2.7.0.1 v30038-pre.**
+**The Current Build is: 2.7.0.2 v30048-pre.**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -25,15 +25,9 @@
 
 #Next Version: 
 
-**Release Date: Very Delayed,**
-**Codename: Not Decided**
+**Release Date: 6/21/16,**
 ### **What to expect:**
-* An Improved Updater
-* An overall Cleanup of Code, and Utilities
-* Lots of Fixes 
-* A Multi-Language Engine (Visit the Translations Page for more info); Which uses ".ini" files. 
-* An improved Extension Manager (May include a better Extension Market--Concept) 
-* The Updater, and First Time Setup (Setup Wizard) will be Integrated into 3DNUS, rather 
-then being seperate VB.net Apps. 
+* An Integrated Updater
+* A Few Fixes
 
 **End of Change-log**
