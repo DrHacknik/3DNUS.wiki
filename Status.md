@@ -1,4 +1,3 @@
-##Development will resume soon! 
 #Current Version: 
 
 **Release Date: Around 6/21/16.**
