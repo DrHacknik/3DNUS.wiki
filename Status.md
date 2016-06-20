@@ -25,7 +25,7 @@
 
 #Next Version: 
 
-**Release Date: 6/21/16,**
+**Release Date: 6/21/16**
 ### **What to expect:**
 * An Integrated Updater
 * A Few Fixes
