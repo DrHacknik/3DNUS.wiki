@@ -1,8 +1,8 @@
 #Current Version: 
 
-**Release Date: Around 6/21/16.**
+**Release Date: Around 6/29/16.**
 
-**The Current Build is: 2.7.0.1 v30041-stable**
+**The Current Build is: 2.7.0.3-stable**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -13,7 +13,7 @@
 
 #Current Dev Version: 
 
-**The Current Build is: 2.7.0.2 v30048-pre.**
+**The Current Build is: 2.7.0.3-pre.**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -24,7 +24,7 @@
 
 #Next Version: 
 
-**Release Date: 6/21/16**
+**Release Date: 7/10/16**
 ### **What to expect:**
 * An Integrated Updater
 * A Few Fixes
