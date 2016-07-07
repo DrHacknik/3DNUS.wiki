@@ -13,7 +13,7 @@
 
 #Current Dev Version: 
 
-**The Current Build is: 3DNUS Nightly-h2kyzh**
+**The Current Build is: 3DNUS Nightly-z8xjxz**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
