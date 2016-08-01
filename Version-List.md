@@ -1,5 +1,3 @@
-# **Current & Previous Builds**
-
 ##What does this mean? 
 There are Multiple different states for Builds; 
 there is: Stable, Pre-Stable, Pre, Beta, and Alpha.
