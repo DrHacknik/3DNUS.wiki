@@ -15,7 +15,7 @@ most completed, but may have minor Bugs or issues.**
 
 **APLHA builds are very buggy, not released, and are mainly Early Dev Builds.**
 
-**[Ver] [Build] [STATE]**
+##**Builds: [Ver] [Build] [STATE]**
 
 ### Early-Present 2016 
 * 2.7.0.6 UNKNOWN BETA
