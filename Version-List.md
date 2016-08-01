@@ -7,7 +7,7 @@ there is: Stable, Pre-Stable, Pre, Beta, and Alpha.
 **Stable** is the Latest FULLY-WORKING release of 3DNUS.
 
 **Pre-Stable** is the Pre-Release (Nightly) before the Stable release, which is
-most completed, but may have minor Bugs or issues.
+mostly completed, but may have minor Bugs or issues.
 
 **Pre** is not STABLE at all, but is a step up from BETA; which is not intended for daily use.
 
