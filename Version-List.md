@@ -9,7 +9,8 @@ there is: Stable, Pre-Stable, Pre, Beta, and Alpha.
 **Pre-Stable** is the Pre-Release (Nightly) before the Stable release, which is
 mostly completed, but may have minor Bugs or issues.
 
-**Pre** is not STABLE at all, but is a step up from BETA; which is not intended for daily use.
+**Pre** is not STABLE at all, but is a step up from BETA; which is not intended for daily use. These builds
+may be released as Nightly builds. 
 
 **BETA** builds are not usually released for Public use, since they're very Buggy, or has many issues.
 
