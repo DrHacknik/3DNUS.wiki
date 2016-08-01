@@ -1,5 +1,21 @@
 # **Current & Previous Builds**
 
+##What does this mean? 
+There are Multiple different states for Builds; 
+there is: Stable, Pre-Stable, Pre, Beta, and Alpha.
+
+Stable is the Latest FULLY-WORKING release of 3DNUS. 
+
+Pre-Stable is the Pre-Release (Nightly) before the Stable release, which is
+most completed, but may have minor Bugs or issues.
+
+Pre is not STABLE at all, but is a step up from BETA; which is not intended for daily use. 
+
+BETA builds are not usually released for Public use, since they're very Buggy, or has many issues. 
+
+APLHA builds are very buggy, not released, and are mainly Early Dev Builds. 
+
+
 **[Ver] [Build] [STATE]**
 
 ### Early-Present 2016 
