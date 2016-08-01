@@ -3,6 +3,7 @@
 **[Ver] [Build] [STATE]**
 
 ### Early-Present 2016 
+* 2.7.0.6 UNKNOWN BETA
 * 2.7.0.5 UNKNOWN STABLE
 * 2.7.0.4 UNKNOWN STABLE
 * 2.7.0.3 UNKNOWN STABLE
