@@ -2,7 +2,7 @@
 
 **Release Date: Around 7/11/16.**
 
-**The Current Build is: 2.7.0.5-stable**
+**The Current Build is: 2.7.0.6-stable**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
