@@ -10,4 +10,4 @@
 
 [Click here to return to the Code Page](https://github.com/zoltx23/3DNUS)
 
-**Development has stopped** 
+**Development has resumed** 
