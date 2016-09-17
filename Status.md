@@ -2,7 +2,7 @@
 
 **Release Date: Around 7/11/16.**
 
-**The Current Build is: 2.7.0.6-stable**
+**The Current Build is: 3.0**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -13,7 +13,7 @@
 
 #Current Dev Version: 
 
-**The Current Build is: 3DNUS 2.8.0.1**
+**The Current Build is: 3DNUS 3.0.0.1**
 **This includes x86 & x64.**
 
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/3DNUS_STATUS_32x64.png)
@@ -24,7 +24,7 @@
 
 #Next Version: 
 
-**Release Date: 8/5/16**
+**Release Date: 9/23/16**
 ### **What to expect:**
 * Bug Fixes
 
