@@ -20,6 +20,8 @@ may be released as Nightly builds.
 
 ### Early-Present 2016 
 
+* 3.0.0.1 UNKNOWN ALPHA
+* 3.0.0.0 UNKNOWN ALPHA
 * 2.8.0.1 UNKNOWN PRE
 * 2.8.0.0 UNKNOWN PRE
 * 2.8.0.0 UNKNOWN BETA
