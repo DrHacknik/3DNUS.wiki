@@ -1,4 +1,4 @@
-#Current Version: 
+# Current Version: 
 
 **Release Date: Around 7/11/16.**
 
@@ -11,7 +11,7 @@
 
 **Extension Manager Build: 1.1.4 v110 - Clyde Hill - !!Dev Build Only!!**
 
-#Current Dev Version: 
+# Current Dev Version: 
 
 **The Current Build is: 3DNUS 3.0.0.1**
 **This includes x86 & x64.**
@@ -22,7 +22,7 @@
 
 **Extension Manager Build: 1.1.4 v110 - Clyde Hill - !!Dev Build Only!!**
 
-#Next Version: 
+# Next Version: 
 
 **Release Date: 9/23/16**
 ### **What to expect:**
