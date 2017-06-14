@@ -1,4 +1,4 @@
-##What does this mean? 
+## What does this mean? 
 There are Multiple different states for Builds; 
 there is: Stable, Pre-Stable, Pre, Beta, and Alpha.
 
@@ -16,7 +16,7 @@ may be released as Nightly builds.
 
 
 
-##**Builds: [Ver] [Build] [STATE]**
+## **Builds: [Ver] [Build] [STATE]**
 
 ### Early-Present 2016 
 
