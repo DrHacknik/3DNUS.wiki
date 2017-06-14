@@ -33,7 +33,7 @@ We use Free/Open-Source components, and the Project is maintained by Volunteers.
 
 NO $$, and it's Non-Profit! 
 
-#Credits
+# Credits
 
 3DNUS was made by Dr.Hacknik (zoltx23), and @MarcuzD.
 
