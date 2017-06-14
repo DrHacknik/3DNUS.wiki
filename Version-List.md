@@ -22,7 +22,7 @@ may be released as Nightly builds.
 
 * 3.0.1.1 UNKNOWN FINAL 
 
-### Early-Present 2016 
+### Early-Late 2016 
 
 * 3.0.0.1 UNKNOWN ALPHA
 * 3.0.0.0 UNKNOWN ALPHA
