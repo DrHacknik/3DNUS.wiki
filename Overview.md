@@ -1,23 +1,11 @@
 ![Status](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/new_3dnus_logo_128.png)
 # Overview of 3DNUS 
-This Overview Supports 2.5-2.7 
+This Overview Supports 2.5-3.2
 
 ## The Basics 
 3DNUS allows you to download Nintendo 3DS Firmware's, and Titles. 
 These FW's/Titles can be Packed as ".cia" files, which can also be 
 installed on a Physical Nintendo 3DS System, or on a Emulator. 
-
-## Extensions
-The Extension Manager allows you to Manage your Extensions, and Download new ones. 
-The possibilities are endless, and you can make your own Extensions. It's so simple, 
-you can do it with your eyes closed! Okay, maybe not. 
-
-In order to do this, you'll need a Computer, and a Copy of Visual Studio. You can use any other
-Program Suite to compile ".exe" app's. 
-Currently, it's Slot based, but soon it (hopefully) wont. 
-You can compile your Finished extension in the DevKit, and write some quick scripts. 
-Such as the "ext_desc.ini" file, and "ext_desc_long.ini" files. I plan on making it Read information from 
-an .xml file rather than Multiple .ini files. 
 
 ## Cross Platform
 I am Planning on making 3DNUS cross-platform, or Multi-platform. 
@@ -39,8 +27,9 @@ NO $$, and it's Non-Profit!
 
 Software Used:
 
-Visual Studio™ 2010,2013,2015. 
+Visual Studio™ 2010,2013,2015,2017. 
 Notepad++ 
+Programmers Notepad
 HexEditor 
 GitHub™
 OneDrive™
