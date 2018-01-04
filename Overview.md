@@ -40,10 +40,3 @@ Software Used:
 And thanks to all our Patient user's, and Helpers! 
 
 © 2014-2016 Dr.Hacknik, and MarcusD
-
-![MarcusD](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/MarcusD.png)
-![Dr.Hacknik](https://raw.githubusercontent.com/zoltx23/3DNUS/master/wiki/status/Dr_Hacknik.png)
-
-
-
-
