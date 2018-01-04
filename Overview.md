@@ -27,15 +27,15 @@ NO $$, and it's Non-Profit!
 
 Software Used:
 
-Visual Studio™ 2010,2013,2015,2017. 
-Notepad++ 
-Programmers Notepad
-HexEditor 
-GitHub™
-OneDrive™
-FileTrip™ (No Longer) 
-Gimp 2.8 ®
-Windows 10™ x64 
+* Visual Studio™ 2010,2013,2015,2017. 
+* Notepad++ 
+* Programmers Notepad
+* HexEditor 
+* GitHub™
+* OneDrive™
+* FileTrip™ (No Longer) 
+* Gimp 2.8 ®
+* Windows 10™ x64 
 
 And thanks to all our Patient user's, and Helpers! 
 
