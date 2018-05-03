@@ -38,5 +38,3 @@ Software Used:
 * Windows 10™ x64 
 
 And thanks to all our Patient user's, and Helpers! 
-
-© 2014-2016 Dr.Hacknik, and MarcusD
